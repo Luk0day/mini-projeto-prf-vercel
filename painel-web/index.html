@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acidentes nas rodovias federais — PRF 2017 a 2025</title>
+<meta name="description" content="Painel com os acidentes registrados pela PRF nas rodovias federais de 2017 a 2025: mortes, estados, horários, trechos e quem morre.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23257de0'/%3E%3Cpath d='M9 26 14 6h4l5 20' stroke='white' stroke-width='2.5' fill='none'/%3E%3Cpath d='M16 9v3M16 15v3M16 21v3' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light;
+    --p-pagina: #f9f9f9;
+    --p-panel: #ffffff;
+    --p-fg: #191919;
+    --p-fg-muted: #666666;
+    --p-text-secondary: #666666;
+    --p-border-line: rgba(11, 11, 11, 0.10);
+    --p-border: rgba(11, 11, 11, 0.14);
+    --p-surface-popover: #ffffff;
+    --p-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --p-serie-1: #257de0;
+    --p-chart-muted: #c9c9c9;
+    --p-chart-grid: #e7e7e7;
+    --p-chart-reference: #8a8a8a;
+    --p-gap-xs: 4px; --p-gap-sm: 8px; --p-gap-md: 12px; --p-gap-lg: 20px;
+    --p-pad-md: 12px; --p-pad-lg: 16px;
+    --p-radius: 8px;
+    --p-font-size-title: 1.75rem; --p-font-size-heading: 1rem;
+    --p-font-size-body: 0.875rem; --p-font-size-caption: 0.8125rem;
+    --p-font-weight-medium: 600;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --p-pagina: #0b0b0b;
+      --p-panel: #191919;
+      --p-fg: #efefef;
+      --p-fg-muted: #9c9c9c;
+      --p-text-secondary: #9c9c9c;
+      --p-border-line: rgba(255, 255, 255, 0.10);
+      --p-border: rgba(255, 255, 255, 0.16);
+      --p-surface-popover: #242424;
+      --p-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.5);
+      --p-serie-1: #338ced;
+      --p-chart-muted: #4a4a4a;
+      --p-chart-grid: #303030;
+      --p-chart-reference: #8a8a8a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--p-pagina); color: var(--p-fg);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 28px 16px 40px; }
+  .prf-select { font: inherit; color: var(--p-fg); background: var(--p-panel); border: 1px solid var(--p-border);
+                border-radius: var(--p-radius); padding: 6px 8px; min-width: 9rem; }
+  .prf-botao:hover, .prf-select:hover { border-color: var(--p-fg-muted); }
+  .prf-carregando { animation: prf-pulsar 1.2s ease-in-out infinite; }
+  @keyframes prf-pulsar { 50% { opacity: 0.45; } }
+  .prf-aviso { background: var(--p-panel); border: 1px solid var(--p-border); border-radius: var(--p-radius);
+               padding: var(--p-pad-md); margin: 0; }
+  footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 32px; font-size: var(--p-font-size-caption);
+           color: var(--p-fg-muted); }
+  footer p { margin: 0 0 4px; }
+
+  .prf { display: flex; flex-direction: column; gap: var(--p-gap-lg); }
+  .prf-titulo { font-weight: 650; font-size: var(--p-font-size-title); margin: 0; }
+  .prf-resumo { margin: 0; color: var(--p-fg); max-width: 70ch; }
+  .prf-resumo b { font-variant-numeric: tabular-nums; }
+  .prf-filtros { display: flex; flex-wrap: wrap; gap: var(--p-gap-md); align-items: flex-end; }
+  .prf-filtros label { display: flex; flex-direction: column; gap: var(--p-gap-xs); font-size: var(--p-font-size-caption); color: var(--p-fg-muted); }
+  .prf-botao { background: none; border: 1px solid var(--p-border-line); border-radius: var(--p-radius); color: var(--p-fg); padding: 6px 12px; font: inherit; cursor: pointer; }
+  .prf-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--p-gap-md); }
+  .prf-card { background: var(--p-panel); border: 1px solid var(--p-border-line); border-radius: var(--p-radius); padding: var(--p-pad-lg); min-width: 0; }
+  .prf-card h2 { font-size: var(--p-font-size-heading); font-weight: var(--p-font-weight-medium); margin: 0 0 var(--p-gap-xs); }
+  .prf-nota { font-size: var(--p-font-size-caption); color: var(--p-fg-muted); margin: 0 0 var(--p-gap-sm); }
+  .prf-rotulo { font-size: var(--p-font-size-caption); color: var(--p-fg-muted); }
+  .prf-numero { font-weight: 650; font-size: var(--p-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .prf-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: var(--p-gap-lg); }
+  .prf-grafico { position: relative; min-height: 220px; }
+  .prf-grafico svg { display: block; width: 100%; overflow: visible; }
+  .prf-grafico text { font-size: 12px; fill: var(--p-text-secondary); font-variant-numeric: tabular-nums; }
+  .prf-grafico text.forte { fill: var(--p-fg); font-weight: 600; }
+  .prf-grafico text.nome { fill: var(--p-fg); }
+  .prf-dica { position: absolute; pointer-events: none; z-index: 5; background: var(--p-surface-popover); border: 1px solid var(--p-border); box-shadow: var(--p-shadow-popover); border-radius: var(--p-radius); padding: 6px 8px; font-size: var(--p-font-size-caption); color: var(--p-fg); max-width: 260px; }
+  .prf-dica div + div { color: var(--p-text-secondary); }
+  .prf-legenda { display: flex; flex-wrap: wrap; gap: var(--p-gap-md); font-size: var(--p-font-size-caption); color: var(--p-fg-muted); margin-bottom: var(--p-gap-sm); }
+  .prf-legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+  .prf-tabela-caixa { overflow-x: auto; }
+  .prf-tabela { width: 100%; border-collapse: collapse; font-size: var(--p-font-size-body); font-variant-numeric: tabular-nums; }
+  .prf-tabela th, .prf-tabela td { padding: 6px 8px; border-bottom: 1px solid var(--p-border-line); text-align: right; white-space: nowrap; }
+  .prf-tabela th { font-size: var(--p-font-size-caption); color: var(--p-fg-muted); font-weight: var(--p-font-weight-medium);
+                   white-space: normal; vertical-align: bottom; }
+  .prf-tabela th:first-child, .prf-tabela td:first-child, .prf-tabela .texto { text-align: left; }
+  .prf-vazio { color: var(--p-fg-muted); font-size: var(--p-font-size-caption); padding: var(--p-pad-md) 0; }
+  .prf details summary { cursor: pointer; color: var(--p-fg-muted); }
+  .prf details li { margin-bottom: var(--p-gap-xs); }
+</style>
+</head>
+<body>
+<main>
+<p class="prf-aviso" id="aviso-arquivo" hidden>
+  Os dados não carregam com a página aberta direto do disco. Rode <code>py -m http.server 8000</code> dentro da pasta
+  <code>painel-web</code> e abra <code>http://localhost:8000</code>.
+</p>
+<noscript><p class="prf-aviso">Este painel precisa de JavaScript ligado.</p></noscript>
+<div class="prf">
+  <header id="cabecalho">
+    <h1 class="prf-titulo">Acidentes nas rodovias federais</h1>
+    <p class="prf-resumo" id="resumo">
+      <span data-draw="escopo">—</span>, de <span data-draw="de">—</span> a <span data-draw="ate">—</span>,
+      <b class="prf-carregando" data-draw="mortos-txt">—</b> pessoas morreram em
+      <b class="prf-carregando" data-draw="acidentes-txt">—</b> acidentes registrados pela PRF:
+      <b class="prf-carregando" data-draw="let-txt">—</b> mortes a cada 100 acidentes<span class="prf-comp" hidden>,
+      <b><span data-draw="razao">—</span> <span data-draw="vezes">—</span></b>
+      a média do país no mesmo período (<span data-draw="let-br-txt">—</span>)</span>.
+    </p>
+  </header>
+
+  <div class="prf-filtros" id="filtros">
+    <label>Estado
+      <select class="prf-select" data-draw="uf-select" aria-label="Estado"></select>
+    </label>
+    <label>De
+      <select class="prf-select prf-de" aria-label="Ano inicial">
+        <option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option>
+        <option>2022</option><option>2023</option><option>2024</option><option>2025</option>
+      </select>
+    </label>
+    <label>Até
+      <select class="prf-select prf-ate" aria-label="Ano final">
+        <option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option>
+        <option>2022</option><option>2023</option><option>2024</option><option>2025</option>
+      </select>
+    </label>
+    <button type="button" class="prf-botao prf-limpar">Limpar filtros</button>
+  </div>
+
+  <div class="prf-kpis" id="numeros">
+    <div class="prf-card" id="kpi-acidentes">
+      <div class="prf-rotulo">Acidentes</div>
+      <div class="prf-numero prf-carregando" data-draw="kpi-acidentes">—</div>
+    </div>
+    <div class="prf-card" id="kpi-mortos">
+      <div class="prf-rotulo">Mortos</div>
+      <div class="prf-numero prf-carregando" data-draw="kpi-mortos">—</div>
+    </div>
+    <div class="prf-card" id="kpi-letalidade">
+      <div class="prf-rotulo">Mortos a cada 100 acidentes</div>
+      <div class="prf-numero prf-carregando" data-draw="kpi-let">—</div>
+      <div class="prf-rotulo">Média do país no período: <span class="prf-carregando" data-draw="kpi-let-br">—</span></div>
+    </div>
+    <div class="prf-card" id="kpi-graves">
+      <div class="prf-rotulo">Feridos graves</div>
+      <div class="prf-numero prf-carregando" data-draw="kpi-graves">—</div>
+    </div>
+  </div>
+
+  <section class="prf-card" id="evolucao">
+    <h2>Mortes a cada 100 acidentes, por ano</h2>
+    <p class="prf-nota">A linha cinza tracejada é a média do país, para comparar quando um estado está escolhido.</p>
+    <div class="prf-grafico prf-carregando" data-draw="g-ano"></div>
+  </section>
+
+  <div class="prf-grade">
+    <section class="prf-card" id="estados">
+      <h2>Mortes a cada 100 acidentes, por estado</h2>
+      <p class="prf-nota">Clique numa barra para filtrar o painel por esse estado.</p>
+      <div class="prf-grafico prf-carregando" data-draw="g-uf"></div>
+    </section>
+    <section class="prf-card" id="mapa">
+      <h2>Onde aconteceram os acidentes com morte</h2>
+      <p class="prf-nota">Cada quadrado tem cerca de 28 km de lado; quanto mais escuro, mais mortes. O traçado das rodovias aparece pelos próprios acidentes.</p>
+      <div class="prf-grafico prf-carregando" data-draw="g-mapa"></div>
+    </section>
+  </div>
+
+  <section class="prf-card" id="trechos">
+    <h2>Trechos de 10 km com mais mortes</h2>
+    <p class="prf-nota">Entre os 40 trechos com mais mortes de cada estado em 2017 a 2025. O município é onde o trecho tem mais acidentes.</p>
+    <div class="prf-tabela-caixa">
+      <table class="prf-tabela">
+        <thead><tr>
+          <th>Trecho</th><th class="texto">UF</th><th class="texto">Município</th>
+          <th>Acidentes</th><th>Mortos</th><th>Mortos a cada 100</th>
+        </tr></thead>
+        <tbody data-draw="t-trechos"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="prf-grade">
+    <section class="prf-card" id="horario">
+      <h2>Mortes a cada 100 acidentes, pela hora do acidente</h2>
+      <p class="prf-nota">Em azul, a madrugada (0h a 5h59). A linha tracejada é a média do filtro.</p>
+      <div class="prf-grafico prf-carregando" data-draw="g-hora"></div>
+    </section>
+    <section class="prf-card" id="pista">
+      <h2>Pista simples, dupla ou múltipla</h2>
+      <p class="prf-nota">Na pista simples, os dois sentidos dividem o mesmo leito.</p>
+      <div class="prf-tabela-caixa">
+        <table class="prf-tabela">
+          <thead><tr>
+            <th>Pista</th><th>Acidentes</th><th>% das mortes</th>
+            <th>Mortos a cada 100</th><th>% das mortes em colisão frontal</th>
+          </tr></thead>
+          <tbody data-draw="t-pista"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div class="prf-grade">
+    <section class="prf-card" id="tipos">
+      <h2>Tipos de acidente que mais matam</h2>
+      <p class="prf-nota">Barras: mortos. À direita, mortos a cada 100 acidentes daquele tipo.</p>
+      <div class="prf-grafico prf-carregando" data-draw="g-tipo"></div>
+    </section>
+    <section class="prf-card" id="causas">
+      <h2>Causas por trás das mortes</h2>
+      <p class="prf-nota">Só 2021 a 2025: a PRF trocou a lista de causas em 2020. As 91 causas foram agrupadas em temas.</p>
+      <div class="prf-grafico prf-carregando" data-draw="g-causa"></div>
+    </section>
+  </div>
+
+  <div class="prf-grade">
+    <section class="prf-card" id="usuarios">
+      <h2>Quem morre</h2>
+      <div class="prf-legenda"><span><i style="background: var(--p-chart-muted)"></i>% das pessoas envolvidas</span><span><i class="prf-cor-1"></i>% dos mortos</span></div>
+      <div class="prf-grafico prf-carregando" data-draw="g-usuario"></div>
+    </section>
+    <section class="prf-card" id="perfil">
+      <h2>Idade das vítimas fatais</h2>
+      <p class="prf-nota">Homens são <b class="prf-carregando" data-draw="pct-homens">—</b>% das vítimas fatais com sexo informado.</p>
+      <div class="prf-grafico prf-carregando" data-draw="g-idade"></div>
+    </section>
+  </div>
+
+  <details id="notas">
+    <summary>Definições e cuidados na leitura</summary>
+    <ul>
+      <li><b>Mortos a cada 100 acidentes</b> mede a gravidade, não a quantidade: um estado pode ter poucos acidentes e muitas mortes em cada um.</li>
+      <li>Os dados cobrem só as rodovias federais atendidas pela PRF, de 2017 a 2025.</li>
+      <li>Em 2020 a PRF trocou a lista de causas; por isso o quadro de causas só usa 2021 a 2025.</li>
+      <li>"Quem morre" e "Idade" vêm do arquivo por pessoa. Em 8% dos acidentes ele não traz todos os veículos, mas as mortes estão completas. Uma morte registrada como testemunha fica de fora.</li>
+      <li>O mapa deixa de fora 2 mortes em acidentes com coordenadas inválidas.</li>
+      <li>Trechos e quadrados com poucos acidentes têm índices instáveis.</li>
+      <li>Os números são associações, não causas: pista simples, por exemplo, também difere em velocidade, iluminação e fiscalização.</li>
+    </ul>
+  </details>
+</div>
+</main>
+<footer>
+  <p>Fonte: Polícia Rodoviária Federal, dados abertos de acidentes de 2017 a 2025, carregados e agregados no MongoDB.</p>
+  <p>Mini-projeto de Tópicos Avançados de Banco de Dados — IFPE Campus Palmares.</p>
+</footer>
+<script src="js/d3.min.js"></script>
+<script src="js/runtime.js"></script>
+<script src="js/painel.js"></script>
+</body>
+</html>

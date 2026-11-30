@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "Carro, caminhonete ou utilitário",
+    "pessoas": 817598,
+    "mortos": 19105,
+    "mortos_por_100_envolvidos": 2.336722937189181,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 55.23392733369994,
+    "pct_das_mortes": 37.590508421218324
+  },
+  {
+    "_id": "Moto",
+    "pessoas": 318641,
+    "mortos": 15337,
+    "mortos_por_100_envolvidos": 4.813253787177419,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 21.526219290577377,
+    "pct_das_mortes": 30.17668817881316
+  },
+  {
+    "_id": "Pedestre",
+    "pessoas": 31209,
+    "mortos": 8094,
+    "mortos_por_100_envolvidos": 25.934826492357978,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 2.1083657716352553,
+    "pct_das_mortes": 15.925546985676059
+  },
+  {
+    "_id": "Caminhão",
+    "pessoas": 218407,
+    "mortos": 5206,
+    "mortos_por_100_envolvidos": 2.383623235519008,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 14.754777246484707,
+    "pct_das_mortes": 10.243192192664882
+  },
+  {
+    "_id": "Bicicleta",
+    "pessoas": 17598,
+    "mortos": 1866,
+    "mortos_por_100_envolvidos": 10.60347766791681,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 1.188856446833837,
+    "pct_das_mortes": 3.6714937824649776
+  },
+  {
+    "_id": "Ônibus",
+    "pessoas": 70914,
+    "mortos": 1081,
+    "mortos_por_100_envolvidos": 1.524381645373269,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 4.790690196089028,
+    "pct_das_mortes": 2.126947898630568
+  },
+  {
+    "_id": "Outros veículos",
+    "pessoas": 5522,
+    "mortos": 97,
+    "mortos_por_100_envolvidos": 1.756609923940601,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 0.37304610179659325,
+    "pct_das_mortes": 0.19085471430820086
+  },
+  {
+    "_id": "Cavaleiro",
+    "pessoas": 357,
+    "mortos": 38,
+    "mortos_por_100_envolvidos": 10.644257703081232,
+    "total_pessoas": 1480246,
+    "total_mortos": 50824,
+    "pct_dos_envolvidos": 0.024117612883264,
+    "pct_das_mortes": 0.07476782622383127
+  }
+]

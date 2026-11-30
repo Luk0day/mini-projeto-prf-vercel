@@ -1,0 +1,138 @@
+[
+  {
+    "_id": "Colisão frontal",
+    "acidentes": 41444,
+    "mortos": 15693,
+    "letalidade": 37.8655535180002,
+    "total_mortos": 50822,
+    "pct_das_mortes": 30.878359765455905
+  },
+  {
+    "_id": "Atropelamento de Pedestre",
+    "acidentes": 28550,
+    "mortos": 8233,
+    "letalidade": 28.837127845884414,
+    "total_mortos": 50822,
+    "pct_das_mortes": 16.19967730510409
+  },
+  {
+    "_id": "Saída de leito carroçável",
+    "acidentes": 100227,
+    "mortos": 5989,
+    "letalidade": 5.975435760822932,
+    "total_mortos": 50822,
+    "pct_das_mortes": 11.784266656172523
+  },
+  {
+    "_id": "Colisão traseira",
+    "acidentes": 119334,
+    "mortos": 5433,
+    "letalidade": 4.552767861632058,
+    "total_mortos": 50822,
+    "pct_das_mortes": 10.690252252961315
+  },
+  {
+    "_id": "Colisão transversal",
+    "acidentes": 78627,
+    "mortos": 4139,
+    "letalidade": 5.264095030969005,
+    "total_mortos": 50822,
+    "pct_das_mortes": 8.14411081814962
+  },
+  {
+    "_id": "Colisão lateral",
+    "acidentes": 79622,
+    "mortos": 3417,
+    "letalidade": 4.291527467282911,
+    "total_mortos": 50822,
+    "pct_das_mortes": 6.72346621541852
+  },
+  {
+    "_id": "Colisão com objeto",
+    "acidentes": 48129,
+    "mortos": 2671,
+    "letalidade": 5.549668598973591,
+    "total_mortos": 50822,
+    "pct_das_mortes": 5.255597969383338
+  },
+  {
+    "_id": "Tombamento",
+    "acidentes": 51605,
+    "mortos": 2266,
+    "letalidade": 4.39104737912993,
+    "total_mortos": 50822,
+    "pct_das_mortes": 4.458698988626972
+  },
+  {
+    "_id": "Capotamento",
+    "acidentes": 20241,
+    "mortos": 884,
+    "letalidade": 4.367373153500321,
+    "total_mortos": 50822,
+    "pct_das_mortes": 1.7394041950336467
+  },
+  {
+    "_id": "Queda de ocupante de veículo",
+    "acidentes": 28038,
+    "mortos": 877,
+    "letalidade": 3.127897852913902,
+    "total_mortos": 50822,
+    "pct_das_mortes": 1.72563063240329
+  },
+  {
+    "_id": "Atropelamento de Animal",
+    "acidentes": 11252,
+    "mortos": 717,
+    "letalidade": 6.3722004976893,
+    "total_mortos": 50822,
+    "pct_das_mortes": 1.4108063437094172
+  },
+  {
+    "_id": "Engavetamento",
+    "acidentes": 9787,
+    "mortos": 302,
+    "letalidade": 3.085725963012159,
+    "total_mortos": 50822,
+    "pct_das_mortes": 0.5942308449096848
+  },
+  {
+    "_id": "Eventos atípicos",
+    "acidentes": 1483,
+    "mortos": 114,
+    "letalidade": 7.687120701281187,
+    "total_mortos": 50822,
+    "pct_das_mortes": 0.22431230569438435
+  },
+  {
+    "_id": "Derramamento de carga",
+    "acidentes": 1604,
+    "mortos": 49,
+    "letalidade": 3.054862842892768,
+    "total_mortos": 50822,
+    "pct_das_mortes": 0.09641493841249853
+  },
+  {
+    "_id": "Danos eventuais",
+    "acidentes": 1003,
+    "mortos": 22,
+    "letalidade": 2.1934197407776668,
+    "total_mortos": 50822,
+    "pct_das_mortes": 0.043288339695407504
+  },
+  {
+    "_id": "Incêndio",
+    "acidentes": 11706,
+    "mortos": 13,
+    "letalidade": 0.11105416025969589,
+    "total_mortos": 50822,
+    "pct_das_mortes": 0.025579473456377157
+  },
+  {
+    "_id": "Sinistro pessoal de trânsito",
+    "acidentes": 20,
+    "mortos": 3,
+    "letalidade": 15.0,
+    "total_mortos": 50822,
+    "pct_das_mortes": 0.005902955413010114
+  }
+]

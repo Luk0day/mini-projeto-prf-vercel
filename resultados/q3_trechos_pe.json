@@ -1,0 +1,172 @@
+{
+  "trechos": [
+    {
+      "_id": {
+        "br": 101,
+        "trecho": 70.0
+      },
+      "municipio_principal": "RECIFE",
+      "acidentes": 1620,
+      "mortos": 82,
+      "letalidade": 5.061728395061729,
+      "rotulo": "BR-101 km 70-80"
+    },
+    {
+      "_id": {
+        "br": 101,
+        "trecho": 50.0
+      },
+      "municipio_principal": "PAULISTA",
+      "acidentes": 1171,
+      "mortos": 81,
+      "letalidade": 6.917164816396243,
+      "rotulo": "BR-101 km 50-60"
+    },
+    {
+      "_id": {
+        "br": 101,
+        "trecho": 40.0
+      },
+      "municipio_principal": "IGARASSU",
+      "acidentes": 1544,
+      "mortos": 72,
+      "letalidade": 4.66321243523316,
+      "rotulo": "BR-101 km 40-50"
+    },
+    {
+      "_id": {
+        "br": 101,
+        "trecho": 60.0
+      },
+      "municipio_principal": "RECIFE",
+      "acidentes": 1763,
+      "mortos": 58,
+      "letalidade": 3.2898468519568915,
+      "rotulo": "BR-101 km 60-70"
+    },
+    {
+      "_id": {
+        "br": 101,
+        "trecho": 80.0
+      },
+      "municipio_principal": "JABOATAO DOS GUARARAPES",
+      "acidentes": 933,
+      "mortos": 53,
+      "letalidade": 5.680600214362272,
+      "rotulo": "BR-101 km 80-90"
+    },
+    {
+      "_id": {
+        "br": 232,
+        "trecho": 50.0
+      },
+      "municipio_principal": "POMBOS",
+      "acidentes": 274,
+      "mortos": 45,
+      "letalidade": 16.423357664233578,
+      "rotulo": "BR-232 km 50-60"
+    },
+    {
+      "_id": {
+        "br": 232,
+        "trecho": 210.0
+      },
+      "municipio_principal": "PESQUEIRA",
+      "acidentes": 93,
+      "mortos": 39,
+      "letalidade": 41.935483870967744,
+      "rotulo": "BR-232 km 210-220"
+    },
+    {
+      "_id": {
+        "br": 101,
+        "trecho": 90.0
+      },
+      "municipio_principal": "CABO DE SANTO AGOSTINHO",
+      "acidentes": 469,
+      "mortos": 33,
+      "letalidade": 7.036247334754798,
+      "rotulo": "BR-101 km 90-100"
+    },
+    {
+      "_id": {
+        "br": 232,
+        "trecho": 190.0
+      },
+      "municipio_principal": "SANHARO",
+      "acidentes": 118,
+      "mortos": 33,
+      "letalidade": 27.966101694915253,
+      "rotulo": "BR-232 km 190-200"
+    },
+    {
+      "_id": {
+        "br": 232,
+        "trecho": 120.0
+      },
+      "municipio_principal": "CARUARU",
+      "acidentes": 324,
+      "mortos": 31,
+      "letalidade": 9.5679012345679,
+      "rotulo": "BR-232 km 120-130"
+    }
+  ],
+  "por_rodovia": [
+    {
+      "_id": 232,
+      "mortos": 832
+    },
+    {
+      "_id": 101,
+      "mortos": 593
+    },
+    {
+      "_id": 423,
+      "mortos": 297
+    },
+    {
+      "_id": 104,
+      "mortos": 223
+    },
+    {
+      "_id": 316,
+      "mortos": 205
+    },
+    {
+      "_id": 428,
+      "mortos": 156
+    },
+    {
+      "_id": 408,
+      "mortos": 155
+    },
+    {
+      "_id": 424,
+      "mortos": 141
+    },
+    {
+      "_id": 407,
+      "mortos": 95
+    },
+    {
+      "_id": 116,
+      "mortos": 64
+    },
+    {
+      "_id": 110,
+      "mortos": 42
+    },
+    {
+      "_id": 122,
+      "mortos": 0
+    },
+    {
+      "_id": 235,
+      "mortos": 0
+    },
+    {
+      "_id": 363,
+      "mortos": 0
+    }
+  ]
+}

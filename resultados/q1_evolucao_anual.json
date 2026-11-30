@@ -1,0 +1,65 @@
+[
+  {
+    "_id": 2017,
+    "acidentes": 89567,
+    "mortos": 6248,
+    "feridos_graves": 18716,
+    "letalidade": 6.975783491687787
+  },
+  {
+    "_id": 2018,
+    "acidentes": 69333,
+    "mortos": 5274,
+    "feridos_graves": 17724,
+    "letalidade": 7.606767340227598
+  },
+  {
+    "_id": 2019,
+    "acidentes": 67558,
+    "mortos": 5340,
+    "feridos_graves": 18631,
+    "letalidade": 7.904319251606028
+  },
+  {
+    "_id": 2020,
+    "acidentes": 63585,
+    "mortos": 5292,
+    "feridos_graves": 17134,
+    "letalidade": 8.32271762208068
+  },
+  {
+    "_id": 2021,
+    "acidentes": 64567,
+    "mortos": 5397,
+    "feridos_graves": 17681,
+    "letalidade": 8.358759118435113
+  },
+  {
+    "_id": 2022,
+    "acidentes": 64606,
+    "mortos": 5441,
+    "feridos_graves": 18173,
+    "letalidade": 8.421818406959106
+  },
+  {
+    "_id": 2023,
+    "acidentes": 67766,
+    "mortos": 5627,
+    "feridos_graves": 18958,
+    "letalidade": 8.303574063689755
+  },
+  {
+    "_id": 2024,
+    "acidentes": 73202,
+    "mortos": 6163,
+    "feridos_graves": 20372,
+    "letalidade": 8.419168875167344
+  },
+  {
+    "_id": 2025,
+    "acidentes": 72529,
+    "mortos": 6043,
+    "feridos_graves": 20018,
+    "letalidade": 8.331839677921934
+  }
+]

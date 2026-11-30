@@ -1,0 +1,73 @@
+{
+  "sexo": [
+    {
+      "_id": "Masculino",
+      "mortos": 41362
+    },
+    {
+      "_id": "Feminino",
+      "mortos": 9267
+    },
+    {
+      "_id": null,
+      "mortos": 195
+    }
+  ],
+  "papel": [
+    {
+      "_id": "Condutor",
+      "mortos": 31122
+    },
+    {
+      "_id": "Passageiro",
+      "mortos": 11570
+    },
+    {
+      "_id": "Pedestre",
+      "mortos": 8094
+    },
+    {
+      "_id": "Cavaleiro",
+      "mortos": 38
+    }
+  ],
+  "idade": [
+    {
+      "_id": 1,
+      "mortos": 1923,
+      "faixa": "até 17"
+    },
+    {
+      "_id": 18,
+      "mortos": 5977,
+      "faixa": "18 a 24"
+    },
+    {
+      "_id": 25,
+      "mortos": 10333,
+      "faixa": "25 a 34"
+    },
+    {
+      "_id": 35,
+      "mortos": 10802,
+      "faixa": "35 a 44"
+    },
+    {
+      "_id": 45,
+      "mortos": 11671,
+      "faixa": "45 a 59"
+    },
+    {
+      "_id": 60,
+      "mortos": 7171,
+      "faixa": "60 ou mais"
+    }
+  ],
+  "idade_mediana": [
+    {
+      "_id": null,
+      "mediana": 40.0,
+      "com_idade": 47877
+    }
+  ]
+}

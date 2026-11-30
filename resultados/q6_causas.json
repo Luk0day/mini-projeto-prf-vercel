@@ -1,0 +1,128 @@
+[
+  {
+    "_id": "Desatenção ou reação tardia",
+    "categoria": "Condutor",
+    "acidentes": 123408,
+    "mortos": 8013,
+    "letalidade": 6.493096071567484,
+    "total_mortos": 28671,
+    "pct_das_mortes": 27.948100868473368
+  },
+  {
+    "_id": "Ultrapassagem ou contramão",
+    "categoria": "Condutor",
+    "acidentes": 19481,
+    "mortos": 6054,
+    "letalidade": 31.07643344797495,
+    "total_mortos": 28671,
+    "pct_das_mortes": 21.115412786439258
+  },
+  {
+    "_id": "Pedestre",
+    "categoria": "Pedestre",
+    "acidentes": 10838,
+    "mortos": 3326,
+    "letalidade": 30.688318878021775,
+    "total_mortos": 28671,
+    "pct_das_mortes": 11.60057200655715
+  },
+  {
+    "_id": "Velocidade",
+    "categoria": "Condutor",
+    "acidentes": 24493,
+    "mortos": 2584,
+    "letalidade": 10.549953047809577,
+    "total_mortos": 28671,
+    "pct_das_mortes": 9.012591119946984
+  },
+  {
+    "_id": "Distância ou manobra",
+    "categoria": "Condutor",
+    "acidentes": 49365,
+    "mortos": 1914,
+    "letalidade": 3.8772409601944697,
+    "total_mortos": 28671,
+    "pct_das_mortes": 6.675735063304384
+  },
+  {
+    "_id": "Via ou sinalização",
+    "categoria": "Via",
+    "acidentes": 24200,
+    "mortos": 1537,
+    "letalidade": 6.351239669421488,
+    "total_mortos": 28671,
+    "pct_das_mortes": 5.360817550835339
+  },
+  {
+    "_id": "Álcool ou drogas",
+    "categoria": "Condutor",
+    "acidentes": 20484,
+    "mortos": 1040,
+    "letalidade": 5.0771333723882055,
+    "total_mortos": 28671,
+    "pct_das_mortes": 3.6273586550870216
+  },
+  {
+    "_id": "Sono",
+    "categoria": "Condutor",
+    "acidentes": 10821,
+    "mortos": 1023,
+    "letalidade": 9.453839756029941,
+    "total_mortos": 28671,
+    "pct_das_mortes": 3.568065292455792
+  },
+  {
+    "_id": "Desrespeito às regras",
+    "categoria": "Condutor",
+    "acidentes": 17723,
+    "mortos": 915,
+    "letalidade": 5.1627828245782315,
+    "total_mortos": 28671,
+    "pct_das_mortes": 3.1913780475044473
+  },
+  {
+    "_id": "Falha do veículo",
+    "categoria": "Veículo",
+    "acidentes": 25374,
+    "mortos": 869,
+    "letalidade": 3.424765508000315,
+    "total_mortos": 28671,
+    "pct_das_mortes": 3.0309371839140598
+  },
+  {
+    "_id": "Animais na pista",
+    "categoria": "Animais",
+    "acidentes": 6591,
+    "mortos": 404,
+    "letalidade": 6.129570626612047,
+    "total_mortos": 28671,
+    "pct_das_mortes": 1.4090893237068813
+  },
+  {
+    "_id": "Clima",
+    "categoria": "Ambiente",
+    "acidentes": 6522,
+    "mortos": 375,
+    "letalidade": 5.749770009199632,
+    "total_mortos": 28671,
+    "pct_das_mortes": 1.3079418227477242
+  },
+  {
+    "_id": "Mal súbito",
+    "categoria": "Condutor",
+    "acidentes": 2784,
+    "mortos": 368,
+    "letalidade": 13.218390804597702,
+    "total_mortos": 28671,
+    "pct_das_mortes": 1.2835269087231
+  },
+  {
+    "_id": "Outros",
+    "categoria": "Outros",
+    "acidentes": 586,
+    "mortos": 249,
+    "letalidade": 42.491467576791806,
+    "total_mortos": 28671,
+    "pct_das_mortes": 0.8684733703044888
+  }
+]

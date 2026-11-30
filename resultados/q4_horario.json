@@ -1,0 +1,188 @@
+{
+  "por_hora": [
+    {
+      "_id": 0,
+      "acidentes": 13659,
+      "mortos": 1565,
+      "letalidade": 11.457646972691998
+    },
+    {
+      "_id": 1,
+      "acidentes": 11801,
+      "mortos": 1420,
+      "letalidade": 12.032878569612745
+    },
+    {
+      "_id": 2,
+      "acidentes": 10651,
+      "mortos": 1362,
+      "letalidade": 12.787531687165524
+    },
+    {
+      "_id": 3,
+      "acidentes": 11301,
+      "mortos": 1598,
+      "letalidade": 14.140341562693568
+    },
+    {
+      "_id": 4,
+      "acidentes": 13905,
+      "mortos": 1852,
+      "letalidade": 13.318950017979144
+    },
+    {
+      "_id": 5,
+      "acidentes": 18995,
+      "mortos": 2375,
+      "letalidade": 12.503290339563042
+    },
+    {
+      "_id": 6,
+      "acidentes": 27261,
+      "mortos": 2304,
+      "letalidade": 8.451634202707165
+    },
+    {
+      "_id": 7,
+      "acidentes": 37481,
+      "mortos": 1895,
+      "letalidade": 5.055894986793309
+    },
+    {
+      "_id": 8,
+      "acidentes": 31400,
+      "mortos": 1480,
+      "letalidade": 4.713375796178345
+    },
+    {
+      "_id": 9,
+      "acidentes": 26521,
+      "mortos": 1427,
+      "letalidade": 5.3806417555899095
+    },
+    {
+      "_id": 10,
+      "acidentes": 26315,
+      "mortos": 1397,
+      "letalidade": 5.308759262777883
+    },
+    {
+      "_id": 11,
+      "acidentes": 27686,
+      "mortos": 1590,
+      "letalidade": 5.742974788701871
+    },
+    {
+      "_id": 12,
+      "acidentes": 25996,
+      "mortos": 1537,
+      "letalidade": 5.912448068933682
+    },
+    {
+      "_id": 13,
+      "acidentes": 27589,
+      "mortos": 1681,
+      "letalidade": 6.093008082931603
+    },
+    {
+      "_id": 14,
+      "acidentes": 30348,
+      "mortos": 2009,
+      "letalidade": 6.619876103861869
+    },
+    {
+      "_id": 15,
+      "acidentes": 32765,
+      "mortos": 2137,
+      "letalidade": 6.5222035708835655
+    },
+    {
+      "_id": 16,
+      "acidentes": 35698,
+      "mortos": 2063,
+      "letalidade": 5.779035240069471
+    },
+    {
+      "_id": 17,
+      "acidentes": 41662,
+      "mortos": 2541,
+      "letalidade": 6.099083097306898
+    },
+    {
+      "_id": 18,
+      "acidentes": 48078,
+      "mortos": 4153,
+      "letalidade": 8.638046507758226
+    },
+    {
+      "_id": 19,
+      "acidentes": 40443,
+      "mortos": 4248,
+      "letalidade": 10.503671834433648
+    },
+    {
+      "_id": 20,
+      "acidentes": 29664,
+      "mortos": 3179,
+      "letalidade": 10.716693635382954
+    },
+    {
+      "_id": 21,
+      "acidentes": 24579,
+      "mortos": 2718,
+      "letalidade": 11.058220432076164
+    },
+    {
+      "_id": 22,
+      "acidentes": 21485,
+      "mortos": 2285,
+      "letalidade": 10.63532697230626
+    },
+    {
+      "_id": 23,
+      "acidentes": 17430,
+      "mortos": 2009,
+      "letalidade": 11.526104417670682
+    }
+  ],
+  "por_fase_do_dia": [
+    {
+      "_id": "Amanhecer",
+      "acidentes": 30824,
+      "mortos": 3717,
+      "letalidade": 12.058785362055541
+    },
+    {
+      "_id": "Plena Noite",
+      "acidentes": 219967,
+      "mortos": 24535,
+      "letalidade": 11.1539458191456
+    },
+    {
+      "_id": "Anoitecer",
+      "acidentes": 34676,
+      "mortos": 2561,
+      "letalidade": 7.385511593032645
+    },
+    {
+      "_id": "Pleno dia",
+      "acidentes": 347246,
+      "mortos": 20012,
+      "letalidade": 5.7630613455590565
+    }
+  ],
+  "fim_de_semana": [
+    {
+      "_id": false,
+      "acidentes": 424281,
+      "mortos": 30904,
+      "letalidade": 7.28385197545966
+    },
+    {
+      "_id": true,
+      "acidentes": 208432,
+      "mortos": 19921,
+      "letalidade": 9.557553542642204
+    }
+  ]
+}

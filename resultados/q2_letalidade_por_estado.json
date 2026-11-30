@@ -1,0 +1,226 @@
+{
+  "estados": [
+    {
+      "_id": "MA",
+      "regiao": "Nordeste",
+      "acidentes": 10871,
+      "mortos": 2162,
+      "letalidade": 19.887774813724587
+    },
+    {
+      "_id": "PA",
+      "regiao": "Norte",
+      "acidentes": 9222,
+      "mortos": 1560,
+      "letalidade": 16.916070266753415
+    },
+    {
+      "_id": "TO",
+      "regiao": "Norte",
+      "acidentes": 5600,
+      "mortos": 805,
+      "letalidade": 14.374999999999998
+    },
+    {
+      "_id": "BA",
+      "regiao": "Nordeste",
+      "acidentes": 33978,
+      "mortos": 4829,
+      "letalidade": 14.212137265289304
+    },
+    {
+      "_id": "AM",
+      "regiao": "Norte",
+      "acidentes": 1116,
+      "mortos": 156,
+      "letalidade": 13.978494623655912
+    },
+    {
+      "_id": "RR",
+      "regiao": "Norte",
+      "acidentes": 1927,
+      "mortos": 261,
+      "letalidade": 13.544369486248053
+    },
+    {
+      "_id": "AL",
+      "regiao": "Nordeste",
+      "acidentes": 5989,
+      "mortos": 775,
+      "letalidade": 12.94039071631324
+    },
+    {
+      "_id": "PI",
+      "regiao": "Nordeste",
+      "acidentes": 12002,
+      "mortos": 1432,
+      "letalidade": 11.931344775870688
+    },
+    {
+      "_id": "CE",
+      "regiao": "Nordeste",
+      "acidentes": 14001,
+      "mortos": 1528,
+      "letalidade": 10.913506178130133
+    },
+    {
+      "_id": "PE",
+      "regiao": "Nordeste",
+      "acidentes": 26009,
+      "mortos": 2805,
+      "letalidade": 10.784728363258871
+    },
+    {
+      "_id": "MT",
+      "regiao": "Centro-Oeste",
+      "acidentes": 22319,
+      "mortos": 2122,
+      "letalidade": 9.50759442627358
+    },
+    {
+      "_id": "MS",
+      "regiao": "Centro-Oeste",
+      "acidentes": 14906,
+      "mortos": 1360,
+      "letalidade": 9.123842747886757
+    },
+    {
+      "_id": "GO",
+      "regiao": "Centro-Oeste",
+      "acidentes": 30362,
+      "mortos": 2662,
+      "letalidade": 8.767538370331335
+    },
+    {
+      "_id": "SE",
+      "regiao": "Nordeste",
+      "acidentes": 5254,
+      "mortos": 431,
+      "letalidade": 8.203273696231443
+    },
+    {
+      "_id": "AC",
+      "regiao": "Norte",
+      "acidentes": 2376,
+      "mortos": 194,
+      "letalidade": 8.164983164983166
+    },
+    {
+      "_id": "MG",
+      "regiao": "Sudeste",
+      "acidentes": 83427,
+      "mortos": 6637,
+      "letalidade": 7.9554580651347875
+    },
+    {
+      "_id": "AP",
+      "regiao": "Norte",
+      "acidentes": 1444,
+      "mortos": 114,
+      "letalidade": 7.894736842105263
+    },
+    {
+      "_id": "PB",
+      "regiao": "Nordeste",
+      "acidentes": 14786,
+      "mortos": 1151,
+      "letalidade": 7.7843906397944
+    },
+    {
+      "_id": "RN",
+      "regiao": "Nordeste",
+      "acidentes": 12902,
+      "mortos": 970,
+      "letalidade": 7.518214230351883
+    },
+    {
+      "_id": "PR",
+      "regiao": "Sul",
+      "acidentes": 70631,
+      "mortos": 5033,
+      "letalidade": 7.125766306579264
+    },
+    {
+      "_id": "RS",
+      "regiao": "Sul",
+      "acidentes": 44123,
+      "mortos": 2864,
+      "letalidade": 6.49094576524715
+    },
+    {
+      "_id": "RO",
+      "regiao": "Norte",
+      "acidentes": 13618,
+      "mortos": 866,
+      "letalidade": 6.359230430312822
+    },
+    {
+      "_id": "ES",
+      "regiao": "Sudeste",
+      "acidentes": 23110,
+      "mortos": 1425,
+      "letalidade": 6.166161834703591
+    },
+    {
+      "_id": "RJ",
+      "regiao": "Sudeste",
+      "acidentes": 47076,
+      "mortos": 2790,
+      "letalidade": 5.926586795819526
+    },
+    {
+      "_id": "SP",
+      "regiao": "Sudeste",
+      "acidentes": 41954,
+      "mortos": 2029,
+      "letalidade": 4.836249225342041
+    },
+    {
+      "_id": "SC",
+      "regiao": "Sul",
+      "acidentes": 74671,
+      "mortos": 3474,
+      "letalidade": 4.652408565574319
+    },
+    {
+      "_id": "DF",
+      "regiao": "Centro-Oeste",
+      "acidentes": 9039,
+      "mortos": 390,
+      "letalidade": 4.31463657484235
+    }
+  ],
+  "regioes": [
+    {
+      "_id": "Nordeste",
+      "acidentes": 135792,
+      "mortos": 16083,
+      "letalidade": 11.843849416755036
+    },
+    {
+      "_id": "Norte",
+      "acidentes": 35303,
+      "mortos": 3956,
+      "letalidade": 11.20584652862363
+    },
+    {
+      "_id": "Centro-Oeste",
+      "acidentes": 76626,
+      "mortos": 6534,
+      "letalidade": 8.527131782945736
+    },
+    {
+      "_id": "Sudeste",
+      "acidentes": 195567,
+      "mortos": 12881,
+      "letalidade": 6.586489540668927
+    },
+    {
+      "_id": "Sul",
+      "acidentes": 189425,
+      "mortos": 11371,
+      "letalidade": 6.002903523822093
+    }
+  ],
+  "brasil": 8.032867982797889
+}

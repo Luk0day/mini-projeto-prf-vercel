@@ -1,0 +1,60 @@
+{
+  "resumo": [
+    {
+      "_id": null,
+      "acidentes": 318,
+      "mortos": 39,
+      "feridos_graves": 111,
+      "letalidade": 12.264150943396226
+    }
+  ],
+  "municipios": [
+    {
+      "_id": "PALMARES",
+      "acidentes": 201,
+      "mortos": 23
+    },
+    {
+      "_id": "XEXEU",
+      "acidentes": 59,
+      "mortos": 7
+    },
+    {
+      "_id": "JOAQUIM NABUCO",
+      "acidentes": 54,
+      "mortos": 9
+    },
+    {
+      "_id": "AGUA PRETA",
+      "acidentes": 4,
+      "mortos": 0
+    }
+  ],
+  "tipos": [
+    {
+      "_id": "Saída de leito carroçável",
+      "acidentes": 85,
+      "mortos": 11
+    },
+    {
+      "_id": "Colisão traseira",
+      "acidentes": 49,
+      "mortos": 10
+    },
+    {
+      "_id": "Colisão transversal",
+      "acidentes": 21,
+      "mortos": 4
+    },
+    {
+      "_id": "Atropelamento de Pedestre",
+      "acidentes": 10,
+      "mortos": 4
+    },
+    {
+      "_id": "Tombamento",
+      "acidentes": 35,
+      "mortos": 3
+    }
+  ]
+}

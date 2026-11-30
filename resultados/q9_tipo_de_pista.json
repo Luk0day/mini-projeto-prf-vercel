@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "Simples",
+    "acidentes": 315728,
+    "mortos": 35617,
+    "colisoes_frontais": 36977,
+    "mortos_em_frontais": 14880,
+    "letalidade": 11.280912684335883,
+    "letalidade_frontal": 40.241231035508555,
+    "total_mortos": 50825,
+    "pct_das_mortes": 70.07771765863257,
+    "pct_mortes_frontais": 41.777802734649185
+  },
+  {
+    "_id": "Dupla",
+    "acidentes": 263068,
+    "mortos": 12985,
+    "colisoes_frontais": 3543,
+    "mortos_em_frontais": 697,
+    "letalidade": 4.935986132862986,
+    "letalidade_frontal": 19.6725938470223,
+    "total_mortos": 50825,
+    "pct_das_mortes": 25.548450565666503,
+    "pct_mortes_frontais": 5.367731998459761
+  },
+  {
+    "_id": "Múltipla",
+    "acidentes": 53917,
+    "mortos": 2223,
+    "colisoes_frontais": 924,
+    "mortos_em_frontais": 116,
+    "letalidade": 4.123003876328431,
+    "letalidade_frontal": 12.554112554112553,
+    "total_mortos": 50825,
+    "pct_das_mortes": 4.373831775700935,
+    "pct_mortes_frontais": 5.218173639226271
+  }
+]

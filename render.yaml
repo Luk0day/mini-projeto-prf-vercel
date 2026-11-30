@@ -1,0 +1,15 @@
+# Blueprint da Render: publica o painel (pasta painel-web) como Static Site gratuito.
+# Na Render: New > Blueprint > escolha este repositório. Cada push na branch principal publica de novo.
+services:
+  - type: web
+    name: painel-acidentes-prf
+    runtime: static
+    buildCommand: echo "Site estatico, nada para compilar"
+    staticPublishPath: ./painel-web
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /dados/*
+        name: Cache-Control
+        value: public, max-age=3600
